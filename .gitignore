@@ -19,79 +19,81 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
-MANIFEST
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+*.manifest
+*.spec
 
 # Virtual environments
 .env
-.venv
-env/
+.env.local
+.env.*.local
 venv/
+.venv/
 ENV/
+env/
 
-# UV
-.uv/
-
-# FastAPI / Python web
+# FastAPI / uvicorn
 *.log
-local_settings.py
-instance/
+logs/
 
-# Testing
-.tox/
-.nox/
-.coverage
-.coverage.*
-htmlcov/
-.pytest_cache/
-.hypothesis/
-
-# Jupyter
-.ipynb_checkpoints
-
-# IDE
-.idea/
-.vscode/
-*.swp
-*.swo
-*~
-.project
-.pydevproject
-.settings/
+# Node
+node_modules/
+.npm
+.yarn/
+.pnp/
+.pnp.js
 
 # Next.js
 .next/
 out/
-node_modules/
+.next/
+next-env.d.ts
+
+# Build outputs
+*.tsbuildinfo
+next-sitemap.config.js
+
+# Environment variables — never commit secrets
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Debug
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# Next.js production
-build/
-
-# Vercel
-.vercel
-
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
-
-# Environment files
-.env*.local
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
-
-# OS
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
 .DS_Store
 Thumbs.db
 
-# Misc
-*.bak
-*.tmp
-*.temp
-
-# Database
+# SQLite databases (dev)
 *.db
+*.sqlite
+*.sqlite3
+
+# Docker
+.docker/
+
+# Logs
+logs/
+*.log
+
+# Coverage
+coverage/
+*.cover
+
+# uv (uv Python package manager)
+.venv
+uv.lock
